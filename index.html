@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knowledge Hub - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to Knowledge Hub</h1>
+    <p>Select a subject to explore related topics</p>
+    <p>by: Pablo Castrejon</p>
+  </header>
+
+  <main>
+    <div class="subjects">
+      <div class="subject" onclick="toggleTopics('mathTopics')">
+        <h2>Mathematics</h2>
+        <ul id="mathTopics" class="topics hidden">
+          <li><a href="algebra.html">Algebra</a></li>
+          <li><a href="geometry.html">Geometry</a></li>
+          <li><a href="calculus.html">Calculus</a></li>
+          <li><a href="statistics.html">Statistics</a></li>
+        </ul>
+      </div>
+
+      <div class="subject" onclick="toggleTopics('scienceTopics')">
+        <h2>Science</h2>
+        <ul id="scienceTopics" class="topics hidden">
+          <li><a href="physics.html">Physics</a></li>
+          <li><a href="chemistry.html">Chemistry</a></li>
+          <li><a href="biology.html">Biology</a></li>
+          <li><a href="astronomy.html">Astronomy</a></li>
+        </ul>
+      </div>
+
+      <div class="subject" onclick="toggleTopics('historyTopics')">
+        <h2>History</h2>
+        <ul id="historyTopics" class="topics hidden">
+          <li><a href="ancient.html">Ancient Civilizations</a></li>
+          <li><a href="medieval.html">Medieval Era</a></li>
+          <li><a href="modern.html">Modern History</a></li>
+          <li><a href="worldwars.html">World Wars</a></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
